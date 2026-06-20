@@ -1,0 +1,10 @@
+# Dependencies
+
+
+.node_modules
+**/node_modules/
+
+.env
+backend/.env
+frontend-admin/.env
+frontend-client/.env
